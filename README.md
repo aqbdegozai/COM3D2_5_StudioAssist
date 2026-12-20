@@ -2,7 +2,7 @@
 
 公式撮影スタジオでキャラクター選択、画面整理、ポーズや髪・スカートの微調整を補助します。
 
-[![最新版](https://img.shields.io/github/v/release/aqbdegozai/COM3D2_5_StudioAssist.svg?label=Latest)](https://github.com/aqbdegozai/COM3D2_5_StudioAssist/releases/latest) [![累計DL](https://img.shields.io/github/downloads/aqbdegozai/COM3D2_5_StudioAssist/total.svg?label=%E7%B4%AF%E8%A8%88DL&color=007ec6)](https://github.com/aqbdegozai/COM3D2_5_StudioAssist/releases)
+[![最新版](https://img.shields.io/github/v/release/aqbdegozai/COM3D2_5_StudioAssist.svg?label=Latest&cacheSeconds=300&v=1.0.30)](https://github.com/aqbdegozai/COM3D2_5_StudioAssist/releases/latest) [![累計DL](https://img.shields.io/github/downloads/aqbdegozai/COM3D2_5_StudioAssist/total.svg?label=%E7%B4%AF%E8%A8%88DL&color=007ec6)](https://github.com/aqbdegozai/COM3D2_5_StudioAssist/releases)
 
 **必要な環境・ファイル**　COM3D2.5 と BepInEx
 
